@@ -58,7 +58,7 @@
   350,
   282,
   360,
-  451
+  472
  ],
  "users": [
   {
@@ -508,6 +508,23 @@
    "trend": 0
   },
   {
+   "user_id": "3596590050",
+   "name": "咯",
+   "value": 62,
+   "overflow": 0,
+   "level": "陌生",
+   "updated_at": 0,
+   "avatar": "https://q1.qlogo.cn/g?b=qq&nk=3596590050&s=100",
+   "spark": [
+    46,
+    48,
+    52,
+    57,
+    62
+   ],
+   "trend": 16
+  },
+  {
    "user_id": "3326461910",
    "name": "羊是我偶像（确信）",
    "value": 44,
@@ -566,19 +583,6 @@
    "level": "陌生",
    "updated_at": 0,
    "avatar": "https://q1.qlogo.cn/g?b=qq&nk=2150972568&s=100",
-   "spark": [
-    41
-   ],
-   "trend": 0
-  },
-  {
-   "user_id": "3596590050",
-   "name": "咯",
-   "value": 41,
-   "overflow": 0,
-   "level": "陌生",
-   "updated_at": 0,
-   "avatar": "https://q1.qlogo.cn/g?b=qq&nk=3596590050&s=100",
    "spark": [
     41
    ],
@@ -694,5 +698,5 @@
    "trend": 0
   }
  ],
- "generatedAt": "2026-12-07 19:35"
+ "generatedAt": "2026-12-07 20:05"
 }
