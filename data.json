@@ -58,7 +58,7 @@
   282,
   360,
   472,
-  343
+  370
  ],
  "users": [
   {
@@ -190,14 +190,12 @@
   {
    "user_id": "3046907097",
    "name": "摸鱼の小胡",
-   "value": 1209,
+   "value": 1235,
    "overflow": 0,
    "level": "心与魂",
    "updated_at": 0,
    "avatar": "https://q1.qlogo.cn/g?b=qq&nk=3046907097&s=100",
    "spark": [
-    855,
-    865,
     876,
     887,
     900,
@@ -225,9 +223,11 @@
     1172,
     1184,
     1197,
-    1209
+    1209,
+    1220,
+    1235
    ],
-   "trend": 667
+   "trend": 693
   },
   {
    "user_id": "2862650468",
@@ -589,6 +589,19 @@
    "trend": 0
   },
   {
+   "user_id": "1921803352",
+   "name": "1921803352",
+   "value": 37,
+   "overflow": 0,
+   "level": "陌生",
+   "updated_at": 0,
+   "avatar": "https://q1.qlogo.cn/g?b=qq&nk=1921803352&s=100",
+   "spark": [
+    37
+   ],
+   "trend": 0
+  },
+  {
    "user_id": "3160442980",
    "name": "Yukawa",
    "value": 33,
@@ -698,5 +711,5 @@
    "trend": 0
   }
  ],
- "generatedAt": "2026-12-08 22:35"
+ "generatedAt": "2026-12-08 23:05"
 }
