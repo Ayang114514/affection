@@ -58,19 +58,18 @@
   360,
   472,
   377,
-  98
+  139
  ],
  "users": [
   {
    "user_id": "2021952647",
    "name": "阿洋",
    "value": 2140,
-   "overflow": 488,
+   "overflow": 490,
    "level": "生死同归",
    "updated_at": 0,
    "avatar": "https://q1.qlogo.cn/g?b=qq&nk=2021952647&s=100",
    "spark": [
-    2140,
     2140,
     2140,
     2140,
@@ -99,6 +98,7 @@
     2140,
     2140,
     2140,
+    2140,
     2140
    ],
    "trend": 0
@@ -107,7 +107,7 @@
    "user_id": "3623578466",
    "name": "她小也（和奶龙离婚了）",
    "value": 2140,
-   "overflow": 500,
+   "overflow": 514,
    "level": "生死同归",
    "updated_at": 0,
    "avatar": "https://q1.qlogo.cn/g?b=qq&nk=3623578466&s=100",
@@ -148,13 +148,12 @@
   {
    "user_id": "1300985872",
    "name": "盛衍磨",
-   "value": 1533,
+   "value": 1547,
    "overflow": 0,
    "level": "魂梦与共",
    "updated_at": 0,
    "avatar": "https://q1.qlogo.cn/g?b=qq&nk=1300985872&s=100",
    "spark": [
-    1127,
     1137,
     1149,
     1160,
@@ -183,20 +182,20 @@
     1464,
     1477,
     1505,
-    1533
+    1533,
+    1547
    ],
-   "trend": 396
+   "trend": 410
   },
   {
    "user_id": "3046907097",
    "name": "摸鱼の小胡",
-   "value": 1235,
+   "value": 1247,
    "overflow": 0,
    "level": "心与魂",
    "updated_at": 0,
    "avatar": "https://q1.qlogo.cn/g?b=qq&nk=3046907097&s=100",
    "spark": [
-    876,
     887,
     900,
     913,
@@ -225,9 +224,10 @@
     1197,
     1209,
     1220,
-    1235
+    1235,
+    1247
    ],
-   "trend": 672
+   "trend": 684
   },
   {
    "user_id": "2862650468",
@@ -711,5 +711,5 @@
    "trend": 0
   }
  ],
- "generatedAt": "2026-12-09 09:35"
+ "generatedAt": "2026-12-09 10:05"
 }
