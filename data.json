@@ -58,14 +58,14 @@
   377,
   469,
   387,
-  35
+  65
  ],
  "users": [
   {
    "user_id": "3623578466",
    "name": "她小也（和奶龙离婚了）",
    "value": 2140,
-   "overflow": 715,
+   "overflow": 745,
    "level": "生死同归",
    "updated_at": 0,
    "avatar": "https://q1.qlogo.cn/g?b=qq&nk=3623578466&s=100",
@@ -712,5 +712,5 @@
    "trend": 0
   }
  ],
- "generatedAt": "2026-12-11 10:35"
+ "generatedAt": "2026-12-11 11:05"
 }
