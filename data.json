@@ -58,14 +58,14 @@
   377,
   469,
   387,
-  0
+  35
  ],
  "users": [
   {
    "user_id": "3623578466",
    "name": "她小也（和奶龙离婚了）",
    "value": 2140,
-   "overflow": 697,
+   "overflow": 715,
    "level": "生死同归",
    "updated_at": 0,
    "avatar": "https://q1.qlogo.cn/g?b=qq&nk=3623578466&s=100",
@@ -107,16 +107,16 @@
    "user_id": "2021952647",
    "name": "阿洋爱吃薯条",
    "value": 2140,
-   "overflow": 590,
+   "overflow": 607,
    "level": "生死同归",
    "updated_at": 0,
    "avatar": "https://q1.qlogo.cn/g?b=qq&nk=2021952647&s=100",
    "spark": [
-    2073,
     2088,
     2103,
     2117,
     2130,
+    2140,
     2140,
     2140,
     2140,
@@ -712,5 +712,5 @@
    "trend": 0
   }
  ],
- "generatedAt": "2026-12-11 00:05"
+ "generatedAt": "2026-12-11 10:35"
 }
