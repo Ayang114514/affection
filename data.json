@@ -58,14 +58,14 @@
   469,
   387,
   303,
-  13
+  60
  ],
  "users": [
   {
    "user_id": "2021952647",
-   "name": "阿洋爱吃薯条",
+   "name": "阿洋",
    "value": 2140,
-   "overflow": 682,
+   "overflow": 729,
    "level": "生死同归",
    "updated_at": 0,
    "avatar": "https://q1.qlogo.cn/g?b=qq&nk=2021952647&s=100",
@@ -185,7 +185,7 @@
     1774,
     1777
    ],
-   "trend": 485
+   "trend": 475
   },
   {
    "user_id": "3046907097",
@@ -712,5 +712,5 @@
    "trend": 0
   }
  ],
- "generatedAt": "2026-12-12 18:35"
+ "generatedAt": "2026-12-12 19:05"
 }
