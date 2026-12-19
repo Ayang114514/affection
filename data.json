@@ -526,6 +526,19 @@
    "trend": 0
   },
   {
+   "user_id": "3905368672",
+   "name": "bot",
+   "value": 52,
+   "overflow": 0,
+   "level": "陌生",
+   "updated_at": 0,
+   "avatar": "https://q1.qlogo.cn/g?b=qq&nk=3905368672&s=100",
+   "spark": [
+    52
+   ],
+   "trend": 0
+  },
+  {
    "user_id": "3326461910",
    "name": "羊是我偶像（确信）",
    "value": 44,
@@ -712,5 +725,5 @@
    "trend": 0
   }
  ],
- "generatedAt": "2026-12-19 15:35"
+ "generatedAt": "2026-12-19 16:05"
 }
